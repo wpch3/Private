@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>MCS.MemoryOptimizer</RootNamespace>
+    <AssemblyName>McsMemoryOptimizer</AssemblyName>
+    <Version>1.0.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- 输出 dll 名固定，便于部署到 plugins -->
+    <AssemblyFileName>McsMemoryOptimizer</AssemblyFileName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      觅长生游戏与 BepInEx 程序集引用。
+      这些 dll 来自你的游戏本地目录，路径需按实际安装位置修改。
+      觅长生为 Unity 2018 + Mono，故引用 net472 兼容的程序集。
+
+      BepInEx 核心（游戏根目录/BepInEx/core 或工坊 BepInEx 目录）：
+        BepInEx.dll
+        0Harmony.dll
+
+      游戏程序集（觅长生_Data/Managed）：
+        UnityEngine.dll
+        UnityEngine.CoreModule.dll
+        UnityEngine.UI.dll
+        Assembly-CSharp.dll
+        Newtonsoft.Json.dll
+    -->
+    <Reference Include="BepInEx">
+      <HintPath>$(McsPath)\BepInEx\core\BepInEx.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(McsPath)\BepInEx\core\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\Assembly-CSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <PropertyGroup>
+    <!-- McsPath 环境变量：指向觅长生游戏根目录，如 D:\steam\steamapps\common\觅长生 -->
+    <McsPath Condition="'$(McsPath)' == ''">D:\steam\steamapps\common\觅长生</McsPath>
+  </PropertyGroup>
+
+</Project>
