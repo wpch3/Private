@@ -4,6 +4,7 @@
 
 ## 先看结论
 
+- **当前最紧急**：游戏卡死在“开始进入游戏”、进不了主界面（2026-12-10）。根因定位与一键排查入口见 [启动卡死诊断_20261210.md](05_资料库/启动卡死诊断_20261210.md)：双击 `4_排查启动卡死.cmd` 先禁用 3 个嫌疑插件（符仙拓展 0.36.2 / 万物编辑器 0.3.1 / 心境联动心情 1.4.0）验证，`5_还原启动卡死排查.cmd` 一键还原。
 - `mod.bin` 是 .NET BinaryFormatter / MS-NRBF，**不是 JSON**。扫描器现在用纯 Python 只读解析，不会调用 .NET 反序列化或实例化类型。
 - BepInEx 5 已按 GUID 和 `[BepInDependency]` 拓扑排序决定加载顺序。**改 DLL 文件名或目录不能控制加载顺序**；`McsModSorter` 现在是兼容审计工具，不再伪装成排序器。
 - 三个插件已有功能实现，但当前沙箱没有 .NET/Mono 编译器，也没有游戏目录，因此**尚未完成 C# 编译、部署和游戏内验证**。
@@ -25,6 +26,17 @@
 ## 快速开始
 
 以下命令都在 `MCS-ModToolkit/` 目录执行。Python 工具仅使用标准库，建议 Python 3.9+。
+
+### 0. 启动卡死专项（进不了主界面时先跑这个）
+
+```powershell
+# Windows 双击 4_排查启动卡死.cmd，或命令行：
+python 02_工作区/scripts/boot_freeze_bisect.py disable --workshop-path "D:\steam\steamapps\workshop\content\1189490" --preset suspects --apply
+# 启动游戏验证后，一键还原：
+python 02_工作区/scripts/boot_freeze_bisect.py enable --workshop-path "D:\steam\steamapps\workshop\content\1189490" --all
+```
+
+先禁用嫌疑插件验证，再用 `bisect`（菜单里的“自动二分定位”）在几轮启动内找出唯一肇事 DLL。禁用只是把 DLL 改名为 `*.mcs-off`，改名前备份并校验 SHA-256，从不删除；框架目录 `2824349934`、`2824845357` 永不触碰。详见 [启动卡死诊断_20261210.md](05_资料库/启动卡死诊断_20261210.md)。
 
 ### 1. 一键采集诊断包并生成修复队列
 

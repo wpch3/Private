@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "generated_from": "2026-12-10 卡死日志（2824349934/BepInEx/LogOutput.log，尾部停在“加载ab”）与 2026-12-07 正常日志对比",
+  "rationale": "卡死当次启动与上一次可启动日志相比，只有四个插件集合发生变化：符仙拓展 0.36.2 首次加载（启动即应用 160 个 Harmony 补丁）、万物编辑器 0.2.4→0.3.1 更新、心境联动心情 1.4.0 首次加载（当次启动才生成配置文件）、等价交换转化桌 4.4.1 被停用（不会引发卡死）。卡点位于链加载完成后插件 Start() 序列的第 17~37 位之间，该窗口的行为会被前面构造期已生效的 Harmony 补丁改变，因此优先禁用新装/更新的三个插件做对照实验。",
+  "suspects": [
+    {
+      "rank": 1,
+      "guid": "mcsplus.core",
+      "plugin_name": "符仙拓展",
+      "plugin_version": "0.36.2",
+      "workshop_id": "3828802048",
+      "relative_path": "plugins/MCSPlus.dll",
+      "reason": "首次加载；构造期应用 160 个 Harmony 补丁（成功 160 失败 0），补丁在所有 Start() 之前生效，可改变卡点窗口内任何插件与游戏启动代码的行为。",
+      "expected_sha256": null
+    },
+    {
+      "rank": 2,
+      "guid": "com.dove.mcs.shentongeditor",
+      "plugin_name": "万物编辑器",
+      "plugin_version": "0.3.1",
+      "workshop_id": "3838278687",
+      "relative_path": "plugins/Next/mod万物编辑器/ShentongNumericEditor.dll",
+      "reason": "0.2.4→0.3.1 更新（DLL 于 2026-12-08 19:10 重新构建）；新版本新增“宿主容器守卫会在启动时处理”等启动期逻辑。同一 DLL 含 com.dove.mcs.gongfaeditor 组件。",
+      "expected_sha256": null
+    },
+    {
+      "rank": 3,
+      "guid": "chuangxiang.xinjingmood",
+      "plugin_name": "心境联动心情",
+      "plugin_version": "1.4.0",
+      "workshop_id": null,
+      "relative_path": null,
+      "reason": "首次加载（BepInEx/config/chuangxiang.xinjingmood.cfg 于卡死当次启动 03:31:18 才首次生成）。具体 DLL 路径随打包方式而定，用 boot_freeze_bisect.py disable --guid chuangxiang.xinjingmood 自动定位。",
+      "expected_sha256": null
+    }
+  ],
+  "keep_note": "等价交换转化桌 4.4.1（com.yourname.michangsheng.emc，3781174232）已于 2026-12-10 01:45 被停用；它不会导致卡死，无需恢复即可继续排查。",
+  "apply_command": "python 02_工作区/scripts/boot_freeze_bisect.py disable --workshop-path \"D:\\steam\\steamapps\\workshop\\content\\1189490\" --preset suspects --apply",
+  "restore_command": "python 02_工作区/scripts/boot_freeze_bisect.py enable --workshop-path \"D:\\steam\\steamapps\\workshop\\content\\1189490\" --all"
+}
