@@ -1,0 +1,630 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{48F99F98-1EE6-4027-93BA-B1082F52BB03}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SkySwordKill.Next</RootNamespace>
+    <AssemblyName>Next</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <LangVersion>10</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_STANDALONE_WIN;FAIRYGUI_SPINE;</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>bin\Debug\Next.xml</DocumentationFile>
+    <NoWarn>1570,1591,1587</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_STANDALONE_WIN;FAIRYGUI_SPINE;</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>bin\Release\Next.xml</DocumentationFile>
+    <NoWarn>1570,1591,1587</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <PostBuildEvent>XCOPY "$(SolutionDir)NextAssets\**" "$(OutDir)NextAssets" /s /r /f /y /i
+XCOPY "$(SolutionDir)Next\NextConfig\**" "$(OutDir)NextConfig" /s /r /f /y /i
+XCOPY "$(SolutionDir)Next\NextLib\**" "$(OutDir)NextLib" /s /r /f /y /i
+XCOPY "$(SolutionDir)Template\**" "$(OutDir)Template" /s /r /f /y /i
+XCOPY "$(OutDir)**" "$(McsPath)\本地Mod测试\Next\plugins" /s /r /f /y /i
+XCOPY "$(SolutionDir)NextModConfig\**" "$(McsPath)\本地Mod测试\Next" /s /r /f /y /i</PostBuildEvent>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="NextLib\Lua\example\ExamplePanel.lua" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Scr\Core\DataGroup.cs" />
+    <Compile Include="Scr\Core\DialogEvent\BindNpc.cs" />
+    <Compile Include="Scr\Core\DialogEvent\OpenGUI.cs" />
+    <Compile Include="Scr\Core\DialogEvent\RunFungusBlock.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SetTrigger.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Trigger.cs" />
+    <Compile Include="Scr\Core\DialogEvent\TriggerAll.cs" />
+    <Compile Include="Scr\Core\DialogSystem\AvatarNextData.cs" />
+    <Compile Include="Scr\Core\DialogSystem\DialogAnalysis.cs" />
+    <Compile Include="Scr\Core\DialogSystem\DialogAnalysis.Utils.cs" />
+    <Compile Include="Scr\Core\DialogSystem\DialogEnvironment.cs" />
+    <Compile Include="Scr\Core\DialogSystem\DialogEventData.cs" />
+    <Compile Include="Scr\Core\DialogSystem\DialogTriggerData.cs" />
+    <Compile Include="Scr\Core\DialogSystem\IDialogEnvQuery.cs" />
+    <Compile Include="Scr\Core\DialogSystem\TriggerState.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnLoadMapScene.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\AddTime.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\Call.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\GetImportantNpcId.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\SetSTalk.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\StartFight.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\Variable.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\VariableCondition.cs" />
+    <Compile Include="Scr\Core\FCanvas\FCommandConverter.cs" />
+    <Compile Include="Scr\Core\FCanvas\FPatch.cs" />
+    <Compile Include="Scr\Core\FCanvas\FPatchCommand.cs" />
+    <Compile Include="Scr\Core\FCanvas\FPatchManager.cs" />
+    <Compile Include="Scr\Core\FCanvas\FPatchRecord.cs" />
+    <Compile Include="Scr\Core\FCanvas\PCommand.cs" />
+    <Compile Include="Scr\Core\FCanvas\PCommandBinderAttribute.cs" />
+    <Compile Include="Scr\Core\FCanvas\PCommand\NextEvent.cs" />
+    <Compile Include="Scr\Core\FCanvas\PCommand\NextInnerEvent.cs" />
+    <Compile Include="Scr\Core\FCanvas\PCommand\NextMenu.cs" />
+    <Compile Include="Scr\Core\FGUI\CommonUndoCommand.cs" />
+    <Compile Include="Scr\Core\FGUI\ComponentBuilder\CtlButtonDrawerBuilder.cs" />
+    <Compile Include="Scr\Core\FGUI\ComponentBuilder\CtlGroupDrawerBuilder.cs" />
+    <Compile Include="Scr\Core\FGUI\ComponentBuilder\CtlInfoDrawerBuilder.cs" />
+    <Compile Include="Scr\Core\FGUI\ComponentBuilder\CtlPropertyDrawerBuilderBase.cs" />
+    <Compile Include="Scr\Core\FGUI\ComponentBuilder\CtlStringPropertyDrawerBuilder.cs" />
+    <Compile Include="Scr\Core\FGUI\ComponentBuilder\CtlTextDrawerBuilder.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlButtonDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlComboSearchBox.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlDoublePropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlDoubleSliderDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlFloatSliderDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlGroupDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlCheckboxPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlDocumentNodeView.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlDocumentView.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlFloatPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlGroupInspector.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlHeaderBar.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIconDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlInfoDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlInfoLinkDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlInspectorBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIntArrayBindTableExPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIntArrayPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIntSliderDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlListProject.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlLongSliderDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlNodeBlock.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlNodeCanvas.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlStringBindDataPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTextLinkDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTextPreviewArea.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTreeProject.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlSeidDataDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTableEditor.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTableList.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTextDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTextInputArea.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlTitleDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlToolsBar.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlToolsSearchBox.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\IDocumentItem.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\IInspector.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\IPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlDropdownPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIDPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIntBindTablePropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIntArrayBindTablePropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlIntPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlPropertyDrawerBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlStringAreaPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlStringPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\CtlPropertyInspector.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\PanelEmptyPage.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\PanelPageBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectListInspectItem.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectListItem.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectListBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectListItemBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectListSeparator.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectTreeNodeBase.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectTreeFolder.cs" />
+    <Compile Include="Scr\Core\FGUI\Component\ProjectTreeItem.cs" />
+    <Compile Include="Scr\Core\FGUI\CtlLongPropertyDrawer.cs" />
+    <Compile Include="Scr\Core\FGUI\DialogBuilder\WindowConfirmDialogBuilder.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowConfirmDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowConfirmDialogExtra.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowIntInputDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowSeidEditorDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowStringAreaInputPreviewDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowTableSelectorDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowStringAreaInputDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowStringInputDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\Dialog\WindowWaitDialog.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUIDragDropManager.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUIPanelBase.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUIWindowLua.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUISceneComponentBase.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUIUtils.cs" />
+    <Compile Include="Scr\Core\FGUI\IUndoCommand.cs" />
+    <Compile Include="Scr\Core\FGUI\IUndoInst.cs" />
+    <Compile Include="Scr\Core\FGUI\NextGLoader.cs" />
+    <Compile Include="Scr\Core\FGUI\PropertyDrawerExtension.cs" />
+    <Compile Include="Scr\Core\FGUI\SequenceCommand.cs" />
+    <Compile Include="Scr\Core\FGUI\UndoExtension.cs" />
+    <Compile Include="Scr\Core\FGUI\UndoInstManager.cs" />
+    <Compile Include="Scr\Core\FGUI\ValueChangedCommand.cs" />
+    <Compile Include="Scr\Core\FGUI\WindowDialogBase.cs" />
+    <Compile Include="Scr\Core\Helper.cs" />
+    <Compile Include="Scr\Core\I18N\NextLanguage.cs" />
+    <Compile Include="Scr\Core\I18N\NextLanguageConfig.cs" />
+    <Compile Include="Scr\Core\ModGUI\ModMainWindow.cs" />
+    <Compile Include="Scr\Core\ModGUI\ProjectTreeFolderModGroup.cs" />
+    <Compile Include="Scr\Core\ModGUI\ProjectTreeItemMod.cs" />
+    <Compile Include="Scr\Core\Mod\ICustomSetting.cs" />
+    <Compile Include="Scr\Core\Mod\ModDataIdNotExistException.cs" />
+    <Compile Include="Scr\Core\Mod\ModException.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_Custom.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_DoubleFloatInput.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_DoubleFloatSlider.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_Dropdown.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_LongIntegerSlider.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_LongIntegerInput.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_StringInput.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition_Toggle.cs" />
+    <Compile Include="Scr\Core\Mod\ModGroup.cs" />
+    <Compile Include="Scr\Core\Mod\ModConfigSetting.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinition.cs" />
+    <Compile Include="Scr\Core\Mod\ModSettingDefinitionConverter.cs" />
+    <Compile Include="Scr\Core\Mod\ModType.cs" />
+    <Compile Include="Scr\Core\Mod\ModOpenException.cs" />
+    <Compile Include="Scr\Core\Mod\SettingTypeAttribute.cs" />
+    <Compile Include="Scr\Core\Patch\FungusClonePatch.cs" />
+    <Compile Include="Scr\Core\Patch\MainUIMagPatch.cs" />
+    <Compile Include="Scr\Core\Patch\QuitSaveChangePatch.cs" />
+    <Compile Include="Scr\Core\Patch\SceneChangePatch.cs" />
+    <Compile Include="Scr\Core\Res\ABRefAsset.cs" />
+    <Compile Include="Scr\Core\Res\ABResLoader.cs" />
+    <Compile Include="Scr\Core\Res\BytesAsset.cs" />
+    <Compile Include="Scr\Core\Res\FileAsset.cs" />
+    <Compile Include="Scr\Core\Res\FileResLoader.cs" />
+    <Compile Include="Scr\Core\Res\IResLoader.cs" />
+    <Compile Include="Scr\Core\Res\ResMapper.cs" />
+    <Compile Include="Scr\Core\Res\ResourcesManager.cs" />
+    <Compile Include="Scr\Core\Utils\AccessExtension.cs" />
+    <Compile Include="Scr\Core\Utils\FileUtils.cs" />
+    <Compile Include="Scr\Core\Utils\LinqExtension.cs" />
+    <Compile Include="Scr\Core\Utils\MainPanelButtonAnimation.cs" />
+    <Compile Include="Scr\Core\Utils\MathTools.cs" />
+    <Compile Include="Scr\Core\Utils\UnityUtils.cs" />
+    <Compile Include="Scr\Core\Utils\Vector2Converter.cs" />
+    <Compile Include="Scr\FairyGUI\**" />
+    <Compile Include="Scr\Core\ConfigTarget.cs" />
+    <Compile Include="Scr\Core\ConfigurationManagerAttribute.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddComprehensionExp.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddCongenitalBuff.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddItem.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddNpcItem.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddRelation.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddThinking.cs" />
+    <Compile Include="Scr\Core\DialogEvent\AddTime.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeAbility.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeAge.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeBaseHpMax.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeBaseMoveSpeed.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeBaseSpirit.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeComprehensionPoint.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeDrugsPoison.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeExp.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeHp.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeInspiration.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeInt.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeLife.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeMentality.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeMoney.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeNpcFav.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeNpcLife.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeNpcSprite.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ChangeTalent.cs" />
+    <Compile Include="Scr\Core\DialogEvent\CloseTabUI.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Death.cs" />
+    <Compile Include="Scr\Core\DialogEvent\DialogEventAttribute.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Event.cs" />
+    <Compile Include="Scr\Core\DialogEvent\HideCG.cs" />
+    <Compile Include="Scr\Core\DialogEvent\IDialogEvent.cs" />
+    <Compile Include="Scr\Core\DialogEvent\If.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Input.cs" />
+    <Compile Include="Scr\Core\DialogEvent\LearnSkill.cs" />
+    <Compile Include="Scr\Core\DialogEvent\LearnStaticSkill.cs" />
+    <Compile Include="Scr\Core\DialogEvent\LearnTrainSkill.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Nothing.cs" />
+    <Compile Include="Scr\Core\DialogEvent\PlayEffect.cs" />
+    <Compile Include="Scr\Core\DialogEvent\PlayMusic.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Print.cs" />
+    <Compile Include="Scr\Core\DialogEvent\RemoveCongenitalBuff.cs" />
+    <Compile Include="Scr\Core\DialogEvent\RemoveItem.cs" />
+    <Compile Include="Scr\Core\DialogEvent\RemoveRelation.cs" />
+    <Compile Include="Scr\Core\DialogEvent\RunLua.cs" />
+    <Compile Include="Scr\Core\DialogEvent\Say.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SendMsg.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SetChar.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SetCustomFace.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SetFace.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SetInt.cs" />
+    <Compile Include="Scr\Core\DialogEvent\SetStr.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ShowCG.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ShowOption.cs" />
+    <Compile Include="Scr\Core\DialogEvent\ShowTip.cs" />
+    <Compile Include="Scr\Core\DialogEvent\StartFight.cs" />
+    <Compile Include="Scr\Core\DialogEvent\UseItem.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnEnterGame.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnFightStart.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnQiYuClose.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnQiYuOption.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnQiYuShow.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnTalk.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnTimeChange.cs" />
+    <Compile Include="Scr\Core\DialogTrigger\OnUseItem.cs" />
+    <Compile Include="Scr\Core\DllTools.cs" />
+    <Compile Include="Scr\Core\ExpressionEvaluator\ExpressionEvaluator.cs" />
+    <Compile Include="Scr\Core\Extension\ExtensionUtils.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUIManager.cs" />
+    <Compile Include="Scr\Core\FGUI\FGUIWindowBase.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\Menu.cs" />
+    <Compile Include="Scr\Core\FCanvas\FakerCommand\Say.cs" />
+    <Compile Include="Scr\Core\FCanvas\FBlock.cs" />
+    <Compile Include="Scr\Core\FCanvas\FCommand.cs" />
+    <Compile Include="Scr\Core\FCanvas\FCommandBinderAttribute.cs" />
+    <Compile Include="Scr\Core\FCanvas\FFlowchart.cs" />
+    <Compile Include="Scr\Core\FCanvas\FFlowchartTools.cs" />
+    <Compile Include="Scr\Core\FCanvas\FVariable.cs" />
+    <Compile Include="Scr\Core\Lua\LuaFileCache.cs" />
+    <Compile Include="Scr\Core\Lua\LuaManager.cs" />
+    <Compile Include="Scr\Core\Main.cs" />
+    <Compile Include="Scr\Core\Main.ModPanel.cs" />
+    <Compile Include="Scr\Core\Mod\MainDataContainer.cs" />
+    <Compile Include="Scr\Core\Mod\ModConfig.cs" />
+    <Compile Include="Scr\Core\Mod\ModLoadException.cs" />
+    <Compile Include="Scr\Core\Mod\ModManager.cs" />
+    <Compile Include="Scr\Core\Mod\ModGroupSetting.cs" />
+    <Compile Include="Scr\Core\Mod\ModState.cs" />
+    <Compile Include="Scr\Core\NextModSetting.cs" />
+    <Compile Include="Scr\Core\Patch\BagActiveSkillGetIconSprite.cs" />
+    <Compile Include="Scr\Core\Patch\BagPassiveSkillGetIconSprite.cs" />
+    <Compile Include="Scr\Core\Patch\GameExDataPatch.cs" />
+    <Compile Include="Scr\Core\Patch\ItemUIPatch.cs" />
+    <Compile Include="Scr\Core\Patch\JsonDataPatch.cs" />
+    <Compile Include="Scr\Core\Patch\ModResourcesLoadSpritePatch.cs" />
+    <Compile Include="Scr\Core\Patch\ModResourcesLoadTexturePatch.cs" />
+    <Compile Include="Scr\Core\Patch\MusicMagPatch.cs" />
+    <Compile Include="Scr\Core\Patch\NpcJieSuanManagerPatch.cs" />
+    <Compile Include="Scr\Core\Patch\ResManagerLoadSpritePatch.cs" />
+    <Compile Include="Scr\Core\Patch\ResManagerLoadTexturePatch.cs" />
+    <Compile Include="Scr\Core\Patch\SetAvatarFacePatch.cs" />
+    <Compile Include="Scr\Core\Patch\SkillIconPatch.cs" />
+    <Compile Include="Scr\Core\Patch\UIFightWeaponItemPatch.cs" />
+    <Compile Include="Scr\Core\SearchNpcData.cs" />
+    <Compile Include="Scr\Core\StaticFace\CustomStaticFaceInfo.cs" />
+    <Compile Include="Scr\Core\StaticFace\StaticFaceUtils.cs" />
+    <Compile Include="Scr\Core\Updater.cs" />
+    <Compile Include="Scr\Core\XiaoYeGUI\InterfaceMaker.cs" />
+    <Compile Include="Scr\Core\XiaoYeGUI\RayBlocker.cs" />
+    <Compile Include="Scr\Core\XiaoYeGUI\ResourceUtils.cs" />
+    <Compile Include="Scr\NextModEditor\Event\EventCenter.cs" />
+    <Compile Include="Scr\NextModEditor\Event\EventSubject.cs" />
+    <Compile Include="Scr\NextModEditor\Event\IEventArgs.cs" />
+    <Compile Include="Scr\NextModEditor\Event\LoadModProjectEventArgs.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\IModData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\IModSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModAffixData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModAffixDataAffixType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModAffixDataProjectType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModAlchemyElementData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModArithmeticOperatorType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModAttackType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModAvatarJsonData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModBuffData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModBuffDataBuffType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModBuffDataOverlayType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModBuffDataRemoveTriggerType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModBuffDataTriggerType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModBuffSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModComparisonOperatorType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModComprehensionData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModComprehensionPhaseData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModCreateAvatarData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModLevelType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModCreateAvatarDataTalentType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModCreateAvatarSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModDataInitAttribute.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModElementType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModFolderFileData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModForgeElementData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModForgePropertyData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemDataArtifactTypeGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModGuideType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemDataPhaseType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemDataQualityType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemDataShopType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemDataType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemDataUseType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemEquipSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemFlagData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModItemUseSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSeidData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSeidDataGroupBase.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSeidMeta.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSeidProperty.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSeidToken.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSFloat.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSingleFileData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSInt.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSIntArray.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSkillData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSkillDataAttackScriptType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSkillDataConsultType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSkillDataPhase.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSkillDataQuality.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSkillSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModSString.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModStaticSkillData.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModStaticSkillSeidDataGroup.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModStaticSkillType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\Data\ModTargetType.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\IModDataClipboardPage.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\ModDataClipboard.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\ModEditorManager.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\ModProject.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\ModUtils.cs" />
+    <Compile Include="Scr\NextModEditor\Mod\ModWorkshop.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelBaseFungusPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelModWorkshop.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTableModAffixDataPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTableModBuffDataPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelModConfig.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTableModCreateAvatarDataPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTableModItemDataPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTableModSkillDataPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTableModStaticSkillDataPage.cs" />
+    <Compile Include="Scr\NextModEditor\PanelPage\PanelTablePageBase.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\CreateWorkshopException.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectListCreateWorkshopItem.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectListCreateWorkshopEmpty.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeEditorBaseItem.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemBaseFungus.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModAffixData.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModBuffData.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModConfig.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModCreateAvatarData.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModItemData.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModSkillData.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeItemModStaticSkillData.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeModProject.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeModProjectReferenced.cs" />
+    <Compile Include="Scr\NextModEditor\PanelProject\ProjectTreeModWorkshop.cs" />
+    <Compile Include="Scr\NextModEditor\Panel\ModEditorMainPanel.cs" />
+    <Compile Include="Scr\NextModEditor\WindowBuilder\WindowCreateABProjectDialogBuilder.cs" />
+    <Compile Include="Scr\NextModEditor\WindowBuilder\WindowCreateWorkshopModDialogBuilder.cs" />
+    <Compile Include="Scr\NextModEditor\Window\WindowCreateABProjectDialog.cs" />
+    <Compile Include="Scr\NextModEditor\Window\WindowCreateWorkshopModDialog.cs" />
+    <Compile Include="Scr\NextModEditor\Window\WindowModSelectorDialog.cs" />
+    <Compile Include="Scr\Xlua\Gen\**" />
+    <Compile Include="Scr\Xlua\Src\CodeEmit.cs" />
+    <Compile Include="Scr\Xlua\Src\CopyByValue.cs" />
+    <Compile Include="Scr\Xlua\Src\DelegateBridge.cs" />
+    <Compile Include="Scr\Xlua\Src\GenAttributes.cs" />
+    <Compile Include="Scr\Xlua\Src\GenericDelegateBridge.cs" />
+    <Compile Include="Scr\Xlua\Src\InternalGlobals.cs" />
+    <Compile Include="Scr\Xlua\Src\LuaBase.cs" />
+    <Compile Include="Scr\Xlua\Src\LuaDLL.cs" />
+    <Compile Include="Scr\Xlua\Src\LuaEnv.cs" />
+    <Compile Include="Scr\Xlua\Src\LuaException.cs" />
+    <Compile Include="Scr\Xlua\Src\LuaFunction.cs" />
+    <Compile Include="Scr\Xlua\Src\LuaTable.cs" />
+    <Compile Include="Scr\Xlua\Src\MethodWarpsCache.cs" />
+    <Compile Include="Scr\Xlua\Src\ObjectCasters.cs" />
+    <Compile Include="Scr\Xlua\Src\ObjectPool.cs" />
+    <Compile Include="Scr\Xlua\Src\ObjectTranslator.cs" />
+    <Compile Include="Scr\Xlua\Src\ObjectTranslatorPool.cs" />
+    <Compile Include="Scr\Xlua\Src\RawObject.cs" />
+    <Compile Include="Scr\Xlua\Src\SignatureLoader.cs" />
+    <Compile Include="Scr\Xlua\Src\StaticLuaCallbacks.cs" />
+    <Compile Include="Scr\Xlua\Src\TemplateEngine\TemplateEngine.cs" />
+    <Compile Include="Scr\Xlua\Src\TypeExtensions.cs" />
+    <Compile Include="Scr\Xlua\Src\Utils.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="NextConfig\**">
+      
+    </Content>
+    <Content Include="NextLib\**">
+      
+    </Content>
+    <Content Include="Scr\Core\ExpressionEvaluator\LICENSE.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\button_hover.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\button_normal.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\button_press.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\guisharp-box.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\guisharp-window.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\textfield hover.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\textfield on.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\textfield.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\toggle on.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\toggle.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\vertical scrollbar thumb.png" />
+    <EmbeddedResource Include="Scr\Core\XiaoYeGUI\Skin\vertical scrollbar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>$(McsPath)\..\..\workshop\content\1189490\2824349934\BepInEx\core\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="BepInEx">
+      <HintPath>$(McsPath)\..\..\workshop\content\1189490\2824349934\BepInEx\core\BepInEx.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\DOTween.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DOTweenPro">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\DOTweenPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\Microsoft.CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="spine-csharp">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\spine-csharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="spine-unity">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\spine-unity.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\System.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\System.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\System.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\System.Drawing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\System.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UniTask">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UniTask.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UniTask.DOTween">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UniTask.DOTween.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UniTask.Linq">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UniTask.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UniTask.TextMeshPro">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UniTask.TextMeshPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.InputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>$(McsPath)\觅长生_Data\Managed\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+         Other similar extension points exist, see Microsoft.Common.targets.
+    <Target Name="BeforeBuild">
+    </Target>
+    <Target Name="AfterBuild">
+    </Target>
+    -->
+</Project>

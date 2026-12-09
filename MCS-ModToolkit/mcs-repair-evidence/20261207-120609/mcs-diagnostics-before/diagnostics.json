@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-07T12:06:38",
+  "paths": {
+    "game": "<GAME>",
+    "bepinex": "<BEPINEX>",
+    "workshop": "<WORKSHOP>",
+    "managed": "<MANAGED>",
+    "log": "<BEPINEX>\\LogOutput.log"
+  },
+  "versions": {
+    "BepInEx": {
+      "path": "<BEPINEX>\\core\\BepInEx.dll",
+      "name": "BepInEx",
+      "version": "5.4.17.0",
+      "reference_count": 7
+    },
+    "Harmony": {
+      "path": "<BEPINEX>\\core\\0Harmony.dll",
+      "name": "0Harmony",
+      "version": "2.5.5.0",
+      "reference_count": 6
+    },
+    "Assembly-CSharp": {
+      "path": "<MANAGED>\\Assembly-CSharp.dll",
+      "name": "Assembly-CSharp",
+      "version": "0.0.0.0",
+      "reference_count": 51
+    },
+    "Next": {
+      "path": "<WORKSHOP>\\2824845357\\plugins\\Next.dll",
+      "name": "Next",
+      "version": "0.9.1.0",
+      "reference_count": 26,
+      "runtime_version": "0.9.1"
+    },
+    "SteamApp": {
+      "path": "D:\\steam\\steamapps\\appmanifest_1189490.acf",
+      "appid": "1189490",
+      "name": "觅长生",
+      "buildid": "14198577",
+      "lastupdated": "",
+      "installdir": "觅长生",
+      "state_flags": "4"
+    },
+    "GameEXE": {
+      "name": "觅长生.exe",
+      "FileVersion": "2018.4.36.7132039",
+      "ProductVersion": "2018.4.36.7132039"
+    }
+  },
+  "counts": {
+    "workshop_mods": 459,
+    "missing_workshop_items": 0,
+    "json_findings": 118,
+    "audited_assemblies": 375,
+    "audit_errors": 45,
+    "audit_warnings": 19,
+    "log_errors": 110
+  },
+  "warnings": []
+}

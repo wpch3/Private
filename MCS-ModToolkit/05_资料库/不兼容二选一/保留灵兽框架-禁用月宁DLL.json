@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "choice": "keep_pet_framework",
+  "selection_status": "alternative_lower_risk",
+  "generated_from": "mcs-repair-evidence/20261207-120609",
+  "rationale": "当前日志中 PetSystem（MaiJiu.MCS.Pet）已成功加载，MCSQuanLiuPaiData 因作者声明的不兼容关系被 BepInEx 跳过。禁用月宁 DLL 不会改变当前运行结果，但会消除显式冲突；2959861130 下的 Next 数据目录仍会独立加载。",
+  "keep": [
+    {
+      "workshop_id": "3091540214",
+      "relative_path": "plugins/PetSystem.dll",
+      "plugin_guid": "MaiJiu.MCS.Pet",
+      "plugin_version": "1.0.0",
+      "sha256": "81ea1237be72f8cac32f5237bb2fffa90ced4fa108277bb57db778a6a0bda857"
+    }
+  ],
+  "actions": [
+    {
+      "workshop_id": "2959861130",
+      "relative_path": "plugins/MCSQuanLiuPai.dll",
+      "expected_sha256": "79670929b10f6c68e45aa018a933f082b555fb92eb02830ed82f2b4e1c038147",
+      "reason": "作者声明与 MaiJiu.MCS.Pet 不兼容；保留已加载的灵兽框架。只禁用 DLL，不删除或禁用 Next 数据。"
+    }
+  ],
+  "known_tradeoff": "月宁全流派 DLL 的自定义 Seid/Buff 补丁继续不可用，与当前日志状态一致；Next 数据仍保留。"
+}

@@ -1,0 +1,61 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>MCS.MemoryOptimizer</RootNamespace>
+    <AssemblyName>McsMemoryOptimizer</AssemblyName>
+    <Version>1.1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- 输出 dll 名固定，便于部署到 plugins -->
+    <AssemblyFileName>McsMemoryOptimizer</AssemblyFileName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 仅安装 .NET SDK 时也可还原 .NET Framework 4.7.2 参考程序集，无需 Visual Studio。 -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      觅长生游戏与 BepInEx 程序集引用。
+      这些 dll 来自你的游戏本地目录，路径需按实际安装位置修改。
+      觅长生为 Unity 2018 + Mono，故引用 net472 兼容的程序集。
+
+      BepInEx 核心（游戏根目录/BepInEx/core 或工坊 BepInEx 目录）：
+        BepInEx.dll
+
+      游戏程序集（觅长生_Data/Managed）：
+        UnityEngine.dll
+        UnityEngine.CoreModule.dll
+        UnityEngine.SceneManagementModule.dll
+        Assembly-CSharp.dll
+    -->
+    <Reference Include="BepInEx" Private="false">
+      <HintPath>$(BepInExPath)\core\BepInEx.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine" Private="false">
+      <HintPath>$(ManagedPath)\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" Private="false">
+      <HintPath>$(ManagedPath)\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SceneManagementModule" Private="false">
+      <HintPath>$(ManagedPath)\UnityEngine.SceneManagementModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp" Private="false">
+      <HintPath>$(ManagedPath)\Assembly-CSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <PropertyGroup>
+    <!-- 可由 build_mods.py 自动注入；也兼容旧 McsPath 环境变量。 -->
+    <McsPath Condition="'$(McsPath)' == ''">D:\steam\steamapps\common\觅长生</McsPath>
+    <BepInExPath Condition="'$(BepInExPath)' == ''">$(McsPath)\BepInEx</BepInExPath>
+    <ManagedPath Condition="'$(ManagedPath)' == ''">$(McsPath)\觅长生_Data\Managed</ManagedPath>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+</Project>

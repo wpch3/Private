@@ -1,0 +1,533 @@
+{
+  "log_path": "C:\\Users\\Administrator\\Downloads\\Private-arena-3cfdc8e9-private\\Private-arena-3cfdc8e9-private\\MCS-ModToolkit\\mcs-repair-evidence\\20261207-120609\\mcs-diagnostics-before\\LogOutput.sanitized.log",
+  "total_lines": 11750,
+  "total_errors": 110,
+  "loaded_plugins": 328,
+  "could_not_load": 2,
+  "all_mod_ids": [
+    "2824349934"
+  ],
+  "by_rule": {
+    "INCOMPATIBLE_PET": [
+      [
+        40,
+        "[Error  :   BepInEx] Could not load [MCSQuanLiuPaiData 1.0.0] because it is incompatible with: MaiJiu.MCS.Pet"
+      ]
+    ],
+    "HARMONY_ADDITEM_PATCH": [
+      [
+        640,
+        "[Error  :  HarmonyX] Failed to patch void KBEngine.Avatar::addItem(int itemID, int Count, JSONObject _seid, bool ShowText): System.Exception: Parameter __args does not contain a valid index"
+      ],
+      [
+        846,
+        "[Error  :  HarmonyX] Failed to patch void KBEngine.Avatar::addItem(int itemID, int Count, JSONObject _seid, bool ShowText): System.Exception: Parameter __args does not contain a valid index"
+      ],
+      [
+        980,
+        "[Error  :  HarmonyX] Failed to patch void KBEngine.Avatar::addItem(int itemID, int Count, JSONObject _seid, bool ShowText): System.Exception: Parameter __args does not contain a valid index"
+      ],
+      [
+        3843,
+        "[Error  :  HarmonyX] Failed to patch void KBEngine.Avatar::addItem(int itemID, int Count, JSONObject _seid, bool ShowText): System.Exception: Parameter __args does not contain a valid index"
+      ],
+      [
+        3909,
+        "[Error  :  HarmonyX] Failed to patch void KBEngine.Avatar::addItem(int itemID, int Count, JSONObject _seid, bool ShowText): System.Exception: Parameter __args does not contain a valid index"
+      ],
+      [
+        3919,
+        "[Error  :  HarmonyX] Failed to patch void KBEngine.Avatar::addItem(int itemID, int Count, JSONObject _seid, bool ShowText): System.Exception: Parameter __args does not contain a valid index"
+      ]
+    ],
+    "GENERIC_ERROR": [
+      [
+        648,
+        "[Error  :   等价交换转化桌] 部分补丁注入异常，但快捷键功能依然受保护保持可用: IL Compile Error (unknown location)"
+      ],
+      [
+        3587,
+        "[Error  :MCSExtraTools] Invalid type MaiJiu.MCS.Pet.PetManager.SpineConfig for instance field MaiJiu.MCS.Pet.PetManager.UIPetShow:SpineConfig"
+      ],
+      [
+        3614,
+        "[Error  :MCSExtraTools] Invalid type MaiJiu.MCS.Pet.PetManager.SpineConfig for instance field MaiJiu.MCS.Pet.PetManager.UIPetShow:SpineConfig"
+      ],
+      [
+        3623,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<AutoMoveToNode>d__32:<>4__this"
+      ],
+      [
+        3625,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<MoveAlongMapMoveNodes>d__35:<>4__this"
+      ],
+      [
+        3627,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<MoveDirectly>d__36:<>4__this"
+      ],
+      [
+        3629,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<MoveSingleStep>d__31:<>4__this"
+      ],
+      [
+        3656,
+        "[Error  :MCSExtraTools] Invalid type MaiJiu.MCS.Pet.PetManager.SpineConfig for instance field MaiJiu.MCS.Pet.PetManager.UIPetShow:SpineConfig"
+      ],
+      [
+        3665,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<AutoMoveToNode>d__32:<>4__this"
+      ],
+      [
+        3667,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<MoveAlongMapMoveNodes>d__35:<>4__this"
+      ],
+      [
+        3669,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<MoveDirectly>d__36:<>4__this"
+      ],
+      [
+        3671,
+        "[Error  :MCSExtraTools] Invalid type top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent for instance field top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent+<MoveSingleStep>d__31:<>4__this"
+      ],
+      [
+        5055,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        5167,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        5191,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        5335,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        5353,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【mod【物品】一键提升NPC突破成功率】的ModIdData时出错"
+      ],
+      [
+        5355,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        5715,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        6141,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        6530,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        8235,
+        "[Error  :      Next]     加载mod 数据出错！Mod名：2968233692 ；目录：<WORKSHOP>\\2968233692\\plugins\\Next\\mod灵界"
+      ],
+      [
+        8716,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        10461,
+        "[Error  :AutoCheckModIdConflict] Object reference not set to an instance of an object"
+      ],
+      [
+        10606,
+        "[Error  :      Next]     加载mod 数据出错！Mod名：3482535732 ；目录：<WORKSHOP>\\3482535732\\plugins\\Next\\mod九州"
+      ],
+      [
+        10722,
+        "[Error  :      Next]     加载mod 数据出错！Mod名：3482535732 ；目录：<WORKSHOP>\\3482535732\\plugins\\Next\\mod雍州"
+      ],
+      [
+        10778,
+        "[Error  :      Next]     加载mod 数据出错！Mod名：3482535732 ；目录：<WORKSHOP>\\3482535732\\plugins\\Next\\mod颍州"
+      ],
+      [
+        11057,
+        "[Error  :      Next]     加载mod 数据出错！Mod名：3582099627 ；目录：<WORKSHOP>\\3582099627\\plugins\\Next\\mod多人战斗拓展"
+      ]
+    ],
+    "NEXTMORECOMMAND_DEP": [
+      [
+        2402,
+        "[Error  :   BepInEx] Could not load [UnsubscribeNextMoreCommandOld 1.0.0] because it has missing dependencies: skyswordkill.plugin.NextMoreCommand"
+      ]
+    ],
+    "XINYUYUE_LOAD": [
+      [
+        3488,
+        "[Error  :XinYuYueTools] XinYuYueTools 加载"
+      ]
+    ],
+    "MCSEXTRA_INIT": [
+      [
+        3562,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品吸收效果失败！"
+      ],
+      [
+        3564,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：MaiJiu.MCS.MJSpine, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3033711351\\plugins\\MaiJiu.MCS.MJSpine.dll，错误日志："
+      ],
+      [
+        3569,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品吸收效果失败！"
+      ],
+      [
+        3571,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：MaiJiu.MCS.MoreFight, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3582099627\\plugins\\MaiJiu.MCS.MoreFight.dll，错误日志："
+      ],
+      [
+        3576,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品吸收效果失败！"
+      ],
+      [
+        3578,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：PetSystem, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3091540214\\plugins\\PetSystem.dll，错误日志："
+      ],
+      [
+        3589,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化NPC物品吸收效果失败！"
+      ],
+      [
+        3591,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：MaiJiu.MCS.MJSpine, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3033711351\\plugins\\MaiJiu.MCS.MJSpine.dll，错误日志："
+      ],
+      [
+        3596,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化NPC物品吸收效果失败！"
+      ],
+      [
+        3598,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：MaiJiu.MCS.MoreFight, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3582099627\\plugins\\MaiJiu.MCS.MoreFight.dll，错误日志："
+      ],
+      [
+        3603,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化NPC物品吸收效果失败！"
+      ],
+      [
+        3605,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：PetSystem, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3091540214\\plugins\\PetSystem.dll，错误日志："
+      ],
+      [
+        3616,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化NPC物品吸收效果失败！"
+      ],
+      [
+        3618,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：JiuZhou, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3482535732\\plugins\\JiuZhou.dll，错误日志："
+      ],
+      [
+        3631,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品类型失败！"
+      ],
+      [
+        3633,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：MaiJiu.MCS.MJSpine, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3033711351\\plugins\\MaiJiu.MCS.MJSpine.dll，错误日志："
+      ],
+      [
+        3638,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品类型失败！"
+      ],
+      [
+        3640,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：MaiJiu.MCS.MoreFight, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3582099627\\plugins\\MaiJiu.MCS.MoreFight.dll，错误日志："
+      ],
+      [
+        3645,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品类型失败！"
+      ],
+      [
+        3647,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：PetSystem, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3091540214\\plugins\\PetSystem.dll，错误日志："
+      ],
+      [
+        3658,
+        "[Error  :MCSExtraTools] 觅长生世界拓展初始化物品类型失败！"
+      ],
+      [
+        3660,
+        "[Error  :MCSExtraTools] 自动反射初始化出现问题，目标程序集信息：JiuZhou, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null，路径：<WORKSHOP>\\3482535732\\plugins\\JiuZhou.dll，错误日志："
+      ]
+    ],
+    "null": [
+      [
+        3565,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3572,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3579,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3592,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3599,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3606,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3619,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3634,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3641,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3648,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ],
+      [
+        3661,
+        "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+      ]
+    ],
+    "HH_MAIJIU_TYPE_RESOLVE": [
+      [
+        3567,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.MJSpine.IndexData:<位置>k__BackingField' (0) due to: Could not resolve type with token 0100002e (from typeref, class/assembly MaiJiu.MCS.HH.Util.Index, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.Index member:(null) signature:<none>"
+      ],
+      [
+        3574,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.MoreFight.Patch.UIHeadPanelPatch:TeamUI' (0) due to: Could not resolve type with token 0100009f (from typeref, class/assembly MaiJiu.MCS.HH.Custom.KeyCall, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Custom.KeyCall member:(null) signature:<none>"
+      ],
+      [
+        3581,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.Scene.MJMove:MJMoveDir' (0) due to: Could not resolve type with token 0100003b (from typeref, class/assembly MaiJiu.MCS.HH.Scene.MoveDirs, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Scene.MoveDirs member:(null) signature:<none>"
+      ],
+      [
+        3583,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.PetManager.SpineConfig:<信息面板>k__BackingField' (1) due to: Could not resolve type with token 0100005f (from typeref, class/assembly MaiJiu.MCS.HH.Util.IndexData, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.IndexData member:(null) signature:<none>"
+      ],
+      [
+        3585,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.PetManager.UIPetTabPanel:move' (3) due to: Could not resolve type with token 01000063 (from typeref, class/assembly MaiJiu.MCS.HH.Util.UIMove, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.UIMove member:(null) signature:<none>"
+      ],
+      [
+        3594,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.MJSpine.IndexData:<位置>k__BackingField' (0) due to: Could not resolve type with token 0100002e (from typeref, class/assembly MaiJiu.MCS.HH.Util.Index, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.Index member:(null) signature:<none>"
+      ],
+      [
+        3601,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.MoreFight.Patch.UIHeadPanelPatch:TeamUI' (0) due to: Could not resolve type with token 0100009f (from typeref, class/assembly MaiJiu.MCS.HH.Custom.KeyCall, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Custom.KeyCall member:(null) signature:<none>"
+      ],
+      [
+        3608,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.Scene.MJMove:MJMoveDir' (0) due to: Could not resolve type with token 0100003b (from typeref, class/assembly MaiJiu.MCS.HH.Scene.MoveDirs, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Scene.MoveDirs member:(null) signature:<none>"
+      ],
+      [
+        3610,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.PetManager.SpineConfig:<信息面板>k__BackingField' (1) due to: Could not resolve type with token 0100005f (from typeref, class/assembly MaiJiu.MCS.HH.Util.IndexData, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.IndexData member:(null) signature:<none>"
+      ],
+      [
+        3612,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.PetManager.UIPetTabPanel:move' (3) due to: Could not resolve type with token 01000063 (from typeref, class/assembly MaiJiu.MCS.HH.Util.UIMove, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.UIMove member:(null) signature:<none>"
+      ],
+      [
+        3621,
+        "[Error  :MCSExtraTools] Could not load type of field 'top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent:reachEvent' (16) due to: Could not resolve type with token 01000058 (from typeref, class/assembly MaiJiu.MCS.HH.Scene.MCommand, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Scene.MCommand member:(null) signature:<none>"
+      ],
+      [
+        3636,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.MJSpine.IndexData:<位置>k__BackingField' (0) due to: Could not resolve type with token 0100002e (from typeref, class/assembly MaiJiu.MCS.HH.Util.Index, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.Index member:(null) signature:<none>"
+      ],
+      [
+        3643,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.MoreFight.Patch.UIHeadPanelPatch:TeamUI' (0) due to: Could not resolve type with token 0100009f (from typeref, class/assembly MaiJiu.MCS.HH.Custom.KeyCall, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Custom.KeyCall member:(null) signature:<none>"
+      ],
+      [
+        3650,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.Scene.MJMove:MJMoveDir' (0) due to: Could not resolve type with token 0100003b (from typeref, class/assembly MaiJiu.MCS.HH.Scene.MoveDirs, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Scene.MoveDirs member:(null) signature:<none>"
+      ],
+      [
+        3652,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.PetManager.SpineConfig:<信息面板>k__BackingField' (1) due to: Could not resolve type with token 0100005f (from typeref, class/assembly MaiJiu.MCS.HH.Util.IndexData, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.IndexData member:(null) signature:<none>"
+      ],
+      [
+        3654,
+        "[Error  :MCSExtraTools] Could not load type of field 'MaiJiu.MCS.Pet.PetManager.UIPetTabPanel:move' (3) due to: Could not resolve type with token 01000063 (from typeref, class/assembly MaiJiu.MCS.HH.Util.UIMove, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Util.UIMove member:(null) signature:<none>"
+      ],
+      [
+        3663,
+        "[Error  :MCSExtraTools] Could not load type of field 'top.Isteyft.MCS.JiuZhou.Scene.AllMapComponent:reachEvent' (16) due to: Could not resolve type with token 01000058 (from typeref, class/assembly MaiJiu.MCS.HH.Scene.MCommand, HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) assembly:HH_MaiJiu, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null type:MaiJiu.MCS.HH.Scene.MCommand member:(null) signature:<none>"
+      ]
+    ],
+    "NEXT_UNKNOWN_SETTING": [
+      [
+        4123,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Dropdown"
+      ],
+      [
+        4299,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Custom"
+      ],
+      [
+        4375,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Toggle"
+      ],
+      [
+        4445,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Toggle"
+      ],
+      [
+        4485,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Dropdown"
+      ],
+      [
+        4517,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Toggle"
+      ],
+      [
+        4569,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Toggle"
+      ],
+      [
+        4961,
+        "[Error  :      Next] System.Exception: Unknown mod setting type: Toggle"
+      ]
+    ],
+    "JSON_INVALID_NUMBER": [
+      [
+        4739,
+        "[Error  :      Next] Newtonsoft.Json.JsonReaderException: Input string '...' is not a valid number. Path 'Settings[0]', line 6, position 21."
+      ]
+    ],
+    "AUTOCHECK_NRE": [
+      [
+        5053,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【黑市商人】的ModIdData时出错"
+      ],
+      [
+        5165,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【异火传说】的ModIdData时出错"
+      ],
+      [
+        5189,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【更多奇遇】的ModIdData时出错"
+      ],
+      [
+        5333,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【开局抽到锦鲤福袋】的ModIdData时出错"
+      ],
+      [
+        5713,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【月之公主菈妮】的ModIdData时出错"
+      ],
+      [
+        6139,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【开局战败】的ModIdData时出错"
+      ],
+      [
+        6528,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【神州折剑录】的ModIdData时出错"
+      ],
+      [
+        8714,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【羲和的觅长生世界Mod】的ModIdData时出错"
+      ],
+      [
+        10459,
+        "[Error  :AutoCheckModIdConflict] 载入Mod【modNPC助力培养突破(测)】的ModIdData时出错"
+      ]
+    ],
+    "NEXT_RANDOMMAP_PARSE": [
+      [
+        8237,
+        "[Error  :      Next]     SkySwordKill.Next.Mod.ModLoadException: 文件 <WORKSHOP>\\2968233692\\plugins\\Next\\mod灵界/Data\\FuBenJsonData\\10281\\RandomMap.json 解析失败 ---> System.NullReferenceException: Object reference not set to an instance of an object"
+      ],
+      [
+        10608,
+        "[Error  :      Next]     SkySwordKill.Next.Mod.ModLoadException: 文件 <WORKSHOP>\\3482535732\\plugins\\Next\\mod九州/Data\\FuBenJsonData\\32000\\RandomMap.json 解析失败 ---> System.NullReferenceException: Object reference not set to an instance of an object"
+      ],
+      [
+        10724,
+        "[Error  :      Next]     SkySwordKill.Next.Mod.ModLoadException: 文件 <WORKSHOP>\\3482535732\\plugins\\Next\\mod雍州/Data\\FuBenJsonData\\75000\\RandomMap.json 解析失败 ---> System.NullReferenceException: Object reference not set to an instance of an object"
+      ],
+      [
+        10780,
+        "[Error  :      Next]     SkySwordKill.Next.Mod.ModLoadException: 文件 <WORKSHOP>\\3482535732\\plugins\\Next\\mod颍州/Data\\FuBenJsonData\\74010\\RandomMap.json 解析失败 ---> System.NullReferenceException: Object reference not set to an instance of an object"
+      ],
+      [
+        11059,
+        "[Error  :      Next]     SkySwordKill.Next.Mod.ModLoadException: 文件 <WORKSHOP>\\3582099627\\plugins\\Next\\mod多人战斗拓展/Data\\FuBenJsonData\\10181\\RandomMap.json 解析失败 ---> System.NullReferenceException: Object reference not set to an instance of an object"
+      ]
+    ]
+  },
+  "unclassified": [
+    [
+      3565,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3572,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3579,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3592,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3599,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3606,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3619,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3634,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3641,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3648,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ],
+    [
+      3661,
+      null,
+      "Exception of type 'System.Reflection.ReflectionTypeLoadException' was thrown."
+    ]
+  ]
+}

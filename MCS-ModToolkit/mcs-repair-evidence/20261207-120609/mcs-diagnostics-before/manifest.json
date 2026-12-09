@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-12-07T12:06:38",
+  "files": [
+    {
+      "name": "compatibility.json",
+      "size": 311720,
+      "sha256": "4c06e60800eb224a33a6064ba2ff64c19c26b714144a8e107c1344025fac39d6"
+    },
+    {
+      "name": "compatibility.md",
+      "size": 42110,
+      "sha256": "0e94c2f1f3cd75047e69b2c88d67c3436bd9eefad117734200d56c55bddbcf97"
+    },
+    {
+      "name": "diagnostics.json",
+      "size": 1570,
+      "sha256": "992ab903cfb74574e35358575c528b3c4044e6d6f24183efa535e21268ae89b1"
+    },
+    {
+      "name": "inventory.json",
+      "size": 1058651,
+      "sha256": "cb44829764cd1e163e6235f2ecdc18d6314aa92fe1433cc0b0251fea12c110e0"
+    },
+    {
+      "name": "inventory.md",
+      "size": 99590,
+      "sha256": "713438e797598029a85fd2f6410b0bed2a743c056505b48359763b966c854c4d"
+    },
+    {
+      "name": "log-diagnosis.json",
+      "size": 26693,
+      "sha256": "bdf578492e0a4bfc3b1efa9e93747d31f01841301e22cc372971f38e8b488bea"
+    },
+    {
+      "name": "log-diagnosis.md",
+      "size": 17742,
+      "sha256": "d315e85c25a15c9ee1bffe2e9bdecbdcfeadbbbef62aef159be8a1560cb037d0"
+    },
+    {
+      "name": "LogOutput.sanitized.log",
+      "size": 494238,
+      "sha256": "1267a6e5f8b07b4fa840ffece22cbe0ba796a36d7831765888268122bdcb7d72"
+    },
+    {
+      "name": "repair-queue.json",
+      "size": 281648,
+      "sha256": "ae728f93c8718316fdf9f0c3e6801117e1522482fca117cfcc98146c8c5e3992"
+    },
+    {
+      "name": "repair-queue.md",
+      "size": 127750,
+      "sha256": "d9a0ff2b90dece8797ced4c7aae159f8ce4470190fab467777d2060ecfacd957"
+    },
+    {
+      "name": "summary.md",
+      "size": 1078,
+      "sha256": "c402b8fd31a5dcd04dae2f3dbb22dac4105c71fd796f29dafe1ec6daebbfc02a"
+    }
+  ]
+}

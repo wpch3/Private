@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "generated_from": "mcs-repair-evidence/20261207-120609",
+  "rationale": "日志已加载 MCSExtraTools 1.3.6、Elemental Mastery 2.0.0、埋久工具库 4.0.0；保留这些版本，禁用其他同名 DLL，避免同 GUID/同程序集名的旧副本同时被发现和绑定。",
+  "keep": [
+    {
+      "workshop_id": "2830211617",
+      "relative_path": "plugins/MCSExtraTools.dll",
+      "plugin_version": "1.3.6",
+      "sha256": "aa1cba48d686ba159a88193d4cd5cd691b95bd45b522b00a0b6731a85e1b5132"
+    },
+    {
+      "workshop_id": "3018994631",
+      "relative_path": "plugins/ElementalMastery.dll",
+      "plugin_version": "2.0.0",
+      "sha256": "4029d275d43d2293b1c68a0b951ed5e7409c3f15270fef0619033f2091aede69"
+    },
+    {
+      "workshop_id": "3018994631",
+      "relative_path": "plugins/HH_MaiJiu.dll",
+      "plugin_version": "4.0.0",
+      "sha256": "016e06795b4ff771b98346671a28b9d76022f9c62ae56b688678632e18c6b919"
+    }
+  ],
+  "actions": [
+    {
+      "workshop_id": "2989270221",
+      "relative_path": "plugins/HH_MaiJiu.dll",
+      "expected_sha256": "19d8051fd6c8ed1487bb61baf4e0e9062b309692e513fd42f988180c3a5e6c1a",
+      "reason": "1.9.0 缺少日志所需的 Index、IndexData、UIMove、MoveDirs、MCommand、KeyCall 类型；保留 3018994631 的 4.0.0。"
+    },
+    {
+      "workshop_id": "3022469099",
+      "relative_path": "plugins/HH_MaiJiu.dll",
+      "expected_sha256": "248bfe09f7b27a057ba3e9e1ff896d8b18c08871cfe7028c8870af93d08de6ca",
+      "reason": "2.1.0 缺少日志所需的 Index、IndexData、UIMove、MoveDirs、MCommand、KeyCall 类型；保留 3018994631 的 4.0.0。"
+    },
+    {
+      "workshop_id": "2989270221",
+      "relative_path": "plugins/ElementalMastery.dll",
+      "expected_sha256": "e3803bde6f3dbd6422376abdf4afb0a4cf172612e6a66b0dc9c7d8aa5273edd1",
+      "reason": "日志已加载 3018994631 的 2.0.0；禁用 1.0.0 副本，避免同 GUID/同程序集名重复绑定。"
+    },
+    {
+      "workshop_id": "3022469099",
+      "relative_path": "plugins/MCSExtraTools.dll",
+      "expected_sha256": "6e2a3640912375ebb13aa455f7650e261bf4400a49724fcf6c3595bebcf26463",
+      "reason": "日志已加载 2830211617 的 1.3.6；禁用内嵌 1.0.5 副本，避免同 GUID/同程序集名重复绑定。"
+    }
+  ]
+}

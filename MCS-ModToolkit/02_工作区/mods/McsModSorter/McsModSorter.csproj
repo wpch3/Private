@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>MCS.ModSorter</RootNamespace>
+    <AssemblyName>McsModSorter</AssemblyName>
+    <Version>1.1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AssemblyFileName>McsModSorter</AssemblyFileName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 仅安装 .NET SDK 时也可还原 .NET Framework 4.7.2 参考程序集，无需 Visual Studio。 -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="All" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx" Private="false">
+      <HintPath>$(BepInExPath)\core\BepInEx.dll</HintPath>
+    </Reference>
+    <Reference Include="0Harmony" Private="false">
+      <HintPath>$(BepInExPath)\core\0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine" Private="false">
+      <HintPath>$(ManagedPath)\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule" Private="false">
+      <HintPath>$(ManagedPath)\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-CSharp" Private="false">
+      <HintPath>$(ManagedPath)\Assembly-CSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <PropertyGroup>
+    <McsPath Condition="'$(McsPath)' == ''">D:\steam\steamapps\common\觅长生</McsPath>
+    <BepInExPath Condition="'$(BepInExPath)' == ''">$(McsPath)\BepInEx</BepInExPath>
+    <ManagedPath Condition="'$(ManagedPath)' == ''">$(McsPath)\觅长生_Data\Managed</ManagedPath>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+</Project>

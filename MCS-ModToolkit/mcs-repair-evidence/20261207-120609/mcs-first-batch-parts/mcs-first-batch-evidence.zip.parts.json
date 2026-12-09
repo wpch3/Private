@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "input_name": "mcs-first-batch-evidence.zip",
+  "input_size": 438064648,
+  "input_sha256": "240264816448e55f1e697105e984d5b24bf50b49658bff5cf8763debea080512",
+  "chunk_size_bytes": 67108864,
+  "chunks": [
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0001",
+      "size": 67108864,
+      "sha256": "cbb2927e4f71bf3b9da55bcc26f647e8efde2f6d7540e5d16f189c84be8f8a43"
+    },
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0002",
+      "size": 67108864,
+      "sha256": "f24d902751c127b85a204c1fd71e089f90c3bea3552ae7600efe4f1733eba903"
+    },
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0003",
+      "size": 67108864,
+      "sha256": "478226bae132bb6f307180416fd845fc76411319bf7c90049d5ebad9a4528473"
+    },
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0004",
+      "size": 67108864,
+      "sha256": "2f6bd3160996e750ca7559ec7eb515fa4bcb77e7aba33c57fec1d6aee2329fd7"
+    },
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0005",
+      "size": 67108864,
+      "sha256": "227951faadd8f710adcac0153257503bda6cc4a51bc4e701bd1540000a691d4a"
+    },
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0006",
+      "size": 67108864,
+      "sha256": "c96dcdcf4a491d7c4d1ab45d968517183d5e0ed633e82e9eede4f2bfefb1d6bd"
+    },
+    {
+      "name": "mcs-first-batch-evidence.zip.part-0007",
+      "size": 35411464,
+      "sha256": "9c43813f3a7e4da31b5468621f40c4d3e0e39f83d3f5fb7c9cb523b3b665021d"
+    }
+  ]
+}
